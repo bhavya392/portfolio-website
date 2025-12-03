@@ -1,0 +1,128 @@
+$primary-purple: #7a32ff;
+$purple-gradient: linear-gradient(135deg, #7a32ff, #b36bff);
+
+.projects {
+  padding: 80px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  background: #faf7ff;
+
+  .section-title {
+    text-align: center;
+    font-size: 2.6rem;
+    font-weight: 700;
+    margin-bottom: 50px;
+    color: black;
+  }
+
+  .projects-container {
+    width: 90%;
+    max-width: 1100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+  }
+
+  .project-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+
+    padding: 40px;
+    background: white;
+    border-radius: 20px;
+    border: 2px solid rgba(122, 50, 255, 0.2);
+
+    box-shadow: 0 10px 20px rgba(122, 50, 255, 0.15);
+    transition: 0.3s ease-in-out;
+
+    &:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 35px rgba(122, 50, 255, 0.25);
+    }
+
+    .project-left {
+      width: 55%;
+
+      h2 {
+        font-size: 1.7rem;
+        font-weight: 600;
+        margin-bottom: 12px;
+        color: #2d0055;;
+      }
+
+      p {
+        font-size: 1rem;
+        color: #5a5a5a;
+        line-height: 1.6;
+        margin-bottom: 25px;
+      }
+
+      .buttons {
+        display: flex;
+        gap: 15px;
+
+        .btn {
+          padding: 10px 24px;
+          border-radius: 10px;
+          font-size: 0.95rem;
+          font-weight: 600;
+          text-decoration: none;
+          transition: 0.3s ease-in-out;
+        }
+
+        .github {
+          background: #2d0055;
+          color: white;
+
+          &:hover {
+            background: #3a0075;
+          }
+        }
+
+        .demo {
+          background: $purple-gradient;
+          color: white;
+
+          &:hover {
+            opacity: 0.85;
+          }
+        }
+      }
+    }
+
+    .project-right {
+      width: 40%;
+      display: flex;
+      justify-content: center;
+
+      img {
+        width: 100%;
+        border-radius: 12px;
+        border: 1px solid rgba(122, 50, 255, 0.3);
+      }
+    }
+  }
+
+  // Responsive
+  @media (max-width: 900px) {
+    .project-card {
+      flex-direction: column;
+      text-align: center;
+      gap: 30px;
+
+      .project-left,
+      .project-right {
+        width: 100%;
+      }
+
+      img {
+        width: 90%;
+      }
+    }
+  }
+}
