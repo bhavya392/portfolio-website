@@ -6,7 +6,7 @@
   background: #f9f9ff;
 
   .content {
-    width: 55%;
+    width: 60%;
 
     h1 {
       font-size: 48px;
@@ -17,7 +17,7 @@
     h2 {
       font-size: 28px;
       margin-bottom: 10px;
-      font-weight: 600;
+      font-weight: 700;
       color: #333;
     }
 
@@ -48,20 +48,7 @@
     }
   }
 
-  .image-container {
-    width: 40%;
-    display: flex;
-    justify-content: center;
-
-    img {
-      width: 300px;
-      height: 350px;
-      object-fit: cover;
-      border-radius: 20px;
-      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
-    }
-  }
-}
+ }
 
 /* Responsive */
 @media (max-width: 768px) {
@@ -72,15 +59,6 @@
     .content {
       width: 100%;
     }
-
-    .image-container {
-      width: 100%;
-      margin-top: 30px;
-
-      img {
-        width: 250px;
-        height: 250px;
-      }
-    }
+   }
   }
-}
+

@@ -1,10 +1,9 @@
 import React from "react";
 import "./styles.scss";
-import myImage from "../../assets/images/myImage.png";
 
 const AboutMe = () => {
   return (
-    <section id="about" className="about-me">
+    <section className="about-me">
       <div className="content">
         <h1>About Me</h1>
 
@@ -24,11 +23,6 @@ const AboutMe = () => {
         </p>
 
         <button>Download Resume</button>
-      </div>
-
-      {/* Right Side Image */}
-      <div className="image-container">
-        <img src={myImage} alt="Bhavyasri" />
       </div>
     </section>
   );
